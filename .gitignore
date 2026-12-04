@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Dependencies & builds
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editors & tools
+.idea/
+.claude/settings.local.json
+
+# Logs
+*.log
