@@ -3,194 +3,215 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name — CAD Portfolio</title>
+  <title>Your Name — CAD Drawing Portfolio</title>
   <meta name="description" content="Civil engineering CAD drawings — CIVL 2150 Civil Engineering Graphics, Fall 2026.">
   <meta name="robots" content="noindex">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to drawings</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">Your Name</span>
-      </a>
-      <nav aria-label="Sections">
-        <ul>
-          <li><a href="#labs">Labs</a></li>
-          <li><a href="#projects">Mini Projects</a></li>
-          <li><a href="#other">Other Work</a></li>
-          <li><a href="#about">About</a></li>
-        </ul>
-      </nav>
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" aria-label="Main">
+    <div class="nav-inner">
+      <!-- Change your name here (second word is highlighted) -->
+      <a class="nav-brand" href="#top">Your <span>Name</span></a>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#labs">Labs</a></li>
+        <li><a href="#projects">Mini Projects</a></li>
+        <li><a href="#other">Other Work</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
     </div>
-  </header>
+  </nav>
 
-  <main id="main">
-    <!-- ============ INTRO ============ -->
+  <main class="container" id="main">
+
+    <!-- ============ HERO ============ -->
     <section class="hero" id="top">
-      <div class="wrap">
-        <p class="eyebrow">Civil Engineering Graphics · Fall 2026</p>
-        <h1>CAD Drawing<br>Portfolio</h1>
-        <p class="lede">
-          A selection of my technical drawings from this term — lab assignments and two mini projects —
-          covering orthographic projection, sectioning, dimensioning and civil site plans.
+      <div>
+        <div class="hero-eyebrow">CIVL 2150 · Fall 2026</div>
+        <h1 class="hero-title">
+          Your Name<br>
+          <em>Civil engineering drawings, drafted in CAD.</em>
+        </h1>
+        <p class="hero-lede">
+          A selection of my technical drawings from <strong>Civil Engineering Graphics</strong> —
+          six lab assignments and two mini projects covering orthographic projection, sectioning,
+          dimensioning and civil site plans.
         </p>
-        <dl class="title-block" aria-label="Portfolio details">
-          <div><dt>Drawn by</dt><dd>Your Name</dd></div>
-          <div><dt>Course</dt><dd>CIVL 2150</dd></div>
-          <div><dt>Sheets</dt><dd>09</dd></div>
-          <div><dt>Term</dt><dd>Fall 2026</dd></div>
-        </dl>
+        <div class="hero-cta">
+          <a href="#labs" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>
+            View drawings
+          </a>
+          <a href="#projects" class="btn btn-secondary">Mini projects</a>
+        </div>
+      </div>
+
+      <!-- Optional photo: save it as images/portrait.jpg. Otherwise your initials show. -->
+      <div class="hero-portrait" data-src="images/portrait.jpg" data-initials="YN" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="block">
+      <div class="section-label">At a glance</div>
+      <div class="facts-grid">
+        <div class="fact">
+          <div class="fact-label">Course</div>
+          <div class="fact-value">CIVL 2150 · Civil Engineering Graphics</div>
+          <div class="fact-value-secondary">Lassonde School of Engineering · Fall 2026</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Portfolio</div>
+          <div class="fact-value">9 drawing sheets</div>
+          <div class="fact-value-secondary">6 lab assignments · 2 mini projects · 1 extra piece</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Tools</div>
+          <div class="fact-value">CAD software you used</div>
+          <div class="fact-value-secondary">e.g. layers, blocks, dimension styles, plotting to scale</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Skills</div>
+          <div class="fact-value">Projection · Sections · Dimensioning</div>
+          <div class="fact-value-secondary">Line weights, annotation standards, title blocks</div>
+        </div>
       </div>
     </section>
 
     <!-- ============ LABS ============
-         To add a drawing: save the image in the images/ folder with the file name
-         shown in data-src (e.g. images/lab-01.png). It appears automatically.
-         Then replace the heading and caption text below it. -->
-    <section class="section" id="labs" aria-labelledby="labs-title">
-      <div class="wrap">
-        <header class="section-head">
-          <span class="section-no">01</span>
-          <h2 id="labs-title">Lab Assignments</h2>
-          <p>Weekly exercises building core drafting skills, one technique at a time.</p>
-        </header>
+         To add a drawing: save the image in images/ with the file name in data-src
+         (e.g. images/lab-01.png) — it appears automatically. Then edit the text below it. -->
+    <section class="block" id="labs">
+      <div class="section-label">Lab assignments</div>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-01.png" data-alt="Lab 1 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 01</span><span>Lab 1</span></p>
-            <h3>Drawing title — e.g. Line Types &amp; Layers</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-01.png" data-alt="Lab 1 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 01 · Lab 1</div>
+          <h3>Drawing title — e.g. Line types &amp; layers</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-02.png" data-alt="Lab 2 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 02</span><span>Lab 2</span></p>
-            <h3>Drawing title — e.g. Orthographic Projection</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-02.png" data-alt="Lab 2 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 02 · Lab 2</div>
+          <h3>Drawing title — e.g. Orthographic projection</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-03.png" data-alt="Lab 3 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 03</span><span>Lab 3</span></p>
-            <h3>Drawing title — e.g. Isometric View</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-03.png" data-alt="Lab 3 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 03 · Lab 3</div>
+          <h3>Drawing title — e.g. Isometric view</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-04.png" data-alt="Lab 4 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 04</span><span>Lab 4</span></p>
-            <h3>Drawing title — e.g. Sectional Views</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-04.png" data-alt="Lab 4 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 04 · Lab 4</div>
+          <h3>Drawing title — e.g. Sectional views</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-05.png" data-alt="Lab 5 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 05</span><span>Lab 5</span></p>
-            <h3>Drawing title — e.g. Dimensioning</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-05.png" data-alt="Lab 5 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 05 · Lab 5</div>
+          <h3>Drawing title — e.g. Dimensioning</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/lab-06.png" data-alt="Lab 6 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 06</span><span>Lab 6</span></p>
-            <h3>Drawing title — e.g. Site Plan</h3>
-            <p class="caption">What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
-          </div>
-        </article>
-      </div>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/lab-06.png" data-alt="Lab 6 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 06 · Lab 6</div>
+          <h3>Drawing title — e.g. Site plan</h3>
+          <p>What the drawing is and what it demonstrates, in one or two sentences. Add a note on a choice you made or a difficulty you solved.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
     </section>
 
     <!-- ============ MINI PROJECTS ============ -->
-    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <header class="section-head">
-          <span class="section-no">02</span>
-          <h2 id="projects-title">Mini Projects</h2>
-          <p>Larger, multi-sheet assignments that bring the lab techniques together.</p>
-        </header>
+    <section class="block" id="projects">
+      <div class="section-label">Mini projects</div>
 
-        <article class="sheet sheet-featured">
-          <figure class="drawing" data-src="images/mini-project-1.png" data-alt="Mini Project 1 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 07</span><span>Mini Project 1</span></p>
-            <h3>Mini Project 1 — project title</h3>
-            <p class="caption">What the project is and what it demonstrates. Explain the main design or drafting decisions, and one problem you had to solve to finish it.</p>
-          </div>
-        </article>
+      <article class="sheet sheet-featured">
+        <figure class="drawing" data-src="images/mini-project-1.png" data-alt="Mini Project 1 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 07 · Mini Project 1 <span class="tag tag-accent">Featured</span></div>
+          <h3>Mini Project 1 — project title</h3>
+          <p>What the project is and what it demonstrates. Explain the main design or drafting decisions, and one problem you had to solve to finish it.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
 
-        <article class="sheet sheet-featured">
-          <figure class="drawing" data-src="images/mini-project-2.png" data-alt="Mini Project 2 drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 08</span><span>Mini Project 2</span></p>
-            <h3>Mini Project 2 — project title</h3>
-            <p class="caption">What the project is and what it demonstrates. Explain the main design or drafting decisions, and one problem you had to solve to finish it.</p>
-          </div>
-        </article>
-      </div>
+      <article class="sheet sheet-featured">
+        <figure class="drawing" data-src="images/mini-project-2.png" data-alt="Mini Project 2 drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 08 · Mini Project 2 <span class="tag tag-accent">Featured</span></div>
+          <h3>Mini Project 2 — project title</h3>
+          <p>What the project is and what it demonstrates. Explain the main design or drafting decisions, and one problem you had to solve to finish it.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
     </section>
 
     <!-- ============ OTHER WORK ============ -->
-    <section class="section" id="other" aria-labelledby="other-title">
-      <div class="wrap">
-        <header class="section-head">
-          <span class="section-no">03</span>
-          <h2 id="other-title">Other Work</h2>
-          <p>Additional drawings I'm proud of.</p>
-        </header>
+    <section class="block" id="other">
+      <div class="section-label">Other work</div>
 
-        <article class="sheet">
-          <figure class="drawing" data-src="images/other-01.png" data-alt="Additional drawing"></figure>
-          <div class="sheet-text">
-            <p class="sheet-meta"><span>Sheet 09</span><span>Extra</span></p>
-            <h3>Drawing title</h3>
-            <p class="caption">What the drawing is, what it demonstrates, and why you chose to include it.</p>
-          </div>
-        </article>
-      </div>
+      <article class="sheet">
+        <figure class="drawing" data-src="images/other-01.png" data-alt="Additional drawing"></figure>
+        <div class="sheet-body">
+          <div class="eyebrow">Sheet 09 · Extra</div>
+          <h3>Drawing title</h3>
+          <p>What the drawing is, what it demonstrates, and why you chose to include it.</p>
+          <div class="tags"><span class="tag">Skill</span><span class="tag">Skill</span></div>
+        </div>
+      </article>
     </section>
 
     <!-- ============ ABOUT ============ -->
-    <section class="section section-alt" id="about" aria-labelledby="about-title">
-      <div class="wrap about">
-        <header class="section-head">
-          <span class="section-no">04</span>
-          <h2 id="about-title">About</h2>
-        </header>
-        <p>
-          I'm a civil engineering student. These drawings were produced for CIVL 2150 — Civil Engineering
-          Graphics at the Lassonde School of Engineering. I'll keep adding new work to this portfolio as I go.
-        </p>
-      </div>
+    <section class="block about" id="about">
+      <div class="section-label">About</div>
+      <p>
+        I'm a civil engineering student at the Lassonde School of Engineering. These drawings were produced
+        for CIVL 2150 — Civil Engineering Graphics, and I'll keep adding new work here as I go.
+      </p>
+      <p>Write a sentence or two about what you enjoy in drafting and design.</p>
     </section>
+
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>© 2026 Your Name · All drawings are my own work.</p>
-      <a href="#top">Back to top ↑</a>
-    </div>
+  <footer class="footer">
+    <span>© 2026 Your Name</span>
+    <span>All drawings are my own work</span>
   </footer>
 
   <dialog class="lightbox" aria-label="Enlarged drawing">
-    <button class="lightbox-close" type="button" aria-label="Close enlarged drawing">✕</button>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged drawing">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
     <img alt="">
   </dialog>
 
