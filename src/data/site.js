@@ -12,5 +12,5 @@ export const site = {
   term: "Fall 2026",
   // Short introduction on the Home page. Replace with your own words.
   intro:
-    "This portfolio collects the CAD drawings I produced in CIVL 2150 — Civil Engineering Graphics. Each sheet is shown large enough to read its linework and dimensions, with a note on what it is and what it demonstrates.",
+    "This portfolio collects the CAD drawings I produced in CIVL 2150 and CVG 1107. Each sheet is shown large enough to read its linework and dimensions, with a note on what it is and what it demonstrates.",
 };

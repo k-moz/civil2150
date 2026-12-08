@@ -61,7 +61,7 @@ export const miniProjects = [
     drawings: [
       {
         id: "mp1-01",
-        sheet: "MP1-01",
+        sheet: "P1-01",
         label: "Project 1",
         title: "Floor Plan and Site Layout",
         caption:
@@ -71,7 +71,7 @@ export const miniProjects = [
       },
       {
         id: "mp1-02",
-        sheet: "MP1-02",
+        sheet: "P1-02",
         label: "Project 1",
         title: "Side Elevation",
         caption:
@@ -81,7 +81,7 @@ export const miniProjects = [
       },
       {
         id: "mp1-03",
-        sheet: "MP1-03",
+        sheet: "P1-03",
         label: "Project 1",
         title: "Wall and Roof Construction Details",
         caption:
@@ -108,7 +108,7 @@ export const miniProjects = [
     drawings: [
       {
         id: "mp2-01",
-        sheet: "MP2-01",
+        sheet: "P2-01",
         label: "Project 2",
         title: "Ground and Second Floor Plans",
         caption:
@@ -118,7 +118,7 @@ export const miniProjects = [
       },
       {
         id: "mp2-02",
-        sheet: "MP2-02",
+        sheet: "P2-02",
         label: "Project 2",
         title: "Elevations and Section A-A'",
         caption:
