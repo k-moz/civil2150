@@ -53,9 +53,9 @@ export const miniProjects = [
     path: "/project-1",
     number: 1,
     title: "Project 1",
-    subtitle: "Single-storey house and site plan",
+    subtitle: "Residential Cottage Design & Architectural Drafting",
     overview:
-      "A single-storey house drawn with its lot: a floor plan placed on a 50 m × 50 m site with a backyard, pool and parking, a side elevation of the same building, and wall and roof construction details.",
+      "A two-phase architectural design and technical drafting project for a proposed cottage in Georgian Bay, Muskoka, Ontario. The project encompasses a detailed side elevation, wall cross-section, and a ground floor plan within a 50 m × 50 m permissible building zone. Developed using AutoCAD, the project demonstrates architectural drafting, construction detailing, functional space planning, site integration, and professional engineering documentation, balancing technical accuracy with aesthetic and client requirements.",
     drawings: [
       {
         id: "mp1-01",
