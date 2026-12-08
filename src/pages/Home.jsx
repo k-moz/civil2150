@@ -75,7 +75,7 @@ export default function Home() {
       {/* ---------- Sections ---------- */}
       <section aria-labelledby="sections-title">
         <Container className="pt-16 sm:pt-20">
-          <SectionHeading index="§" title="Portfolio sections" id="sections-title" />
+          <SectionHeading index="§" title="Portfolio Sections" id="sections-title" />
           <ul className="grid gap-px border border-line bg-line md:grid-cols-3">
             {sections.map((s) => (
               <li key={s.to} className="bg-white">
@@ -107,7 +107,7 @@ export default function Home() {
       {/* ---------- Drawing register ---------- */}
       <section aria-labelledby="register-title">
         <Container className="pt-16 sm:pt-20">
-          <SectionHeading index="§" title="Drawing List" id="register-title" />
+          <SectionHeading index="§" title="Drawings List" id="register-title" />
           <div className="overflow-x-auto border border-line">
             <table className="w-full min-w-[480px] border-collapse text-left text-[15px]">
               <thead className="bg-mist font-mono text-[11px] uppercase tracking-[0.14em] text-slate-600">
