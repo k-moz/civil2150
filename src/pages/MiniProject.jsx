@@ -12,18 +12,23 @@ export default function MiniProject({ project }) {
   const prev = miniProjects[i - 1];
   const next = miniProjects[i + 1];
 
+  // A project may come from another course; otherwise use the site-wide CIVL 2150 details.
+  const institution = project.institution ?? site.university;
+  const course = project.course ?? site.course;
+  const term = project.term ?? site.term;
+
   return (
     <>
       <PageHeader
-        eyebrow={`Section ${String(i + 2).padStart(2, "0")} · ${site.course.code}`}
+        eyebrow={`Section ${String(i + 2).padStart(2, "0")} · ${course.code}`}
         title={project.title}
         description={project.subtitle}
         metaLayout="grid"
         meta={[
-          { label: "Institution", value: site.university },
-          { label: "Course", value: `${site.course.code} – ${site.course.title}` },
+          { label: "Institution", value: institution },
+          { label: "Course", value: `${course.code} – ${course.title}` },
           { label: "Project type", value: project.projectType },
-          { label: "Term", value: site.term },
+          { label: "Term", value: term },
           { label: "Software", value: project.software },
           { label: "Sheets", value: project.drawings.length },
         ]}

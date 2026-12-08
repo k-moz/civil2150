@@ -96,11 +96,15 @@ export const miniProjects = [
     path: "/project-2",
     number: 2,
     title: "Project 2",
-    subtitle: "Two-storey house: plans, elevations and section",
-    projectType: "Final Course Project", // TODO: confirm — copied from Project 1
+    subtitle: "Two-Storey Residential Building & Architectural Drafting",
+    // Optional overrides — this project comes from a different course than the rest of the site.
+    institution: "University of Ottawa",
+    course: { code: "CVG 1107", title: "Civil Engineering Graphics & Seminars" },
+    term: "Winter 2024",
+    projectType: "Final Course Project",
     software: "AutoCAD",
     overview:
-      "A two-storey detached house with an attached garage, drawn as ground and second floor plans, side and front elevations, and a building section along cutting plane A-A'.",
+      "Completed as the final project for CVG 1107 at the University of Ottawa, this project focused on the architectural drafting of a 1,754-square-foot, two-storey residential building based on an existing residential model. Developed using AutoCAD, the project encompasses ground and second-floor plans, front and side elevations, and a detailed sectional view. The project emphasized dimensional accuracy, architectural detailing, imperial-to-metric conversion, layer management, and the application of professional engineering drawing conventions.",
     drawings: [
       {
         id: "mp2-01",
