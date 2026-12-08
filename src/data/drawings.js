@@ -46,13 +46,13 @@ export const labDrawings = [
   },
 ];
 
-/** Mini projects — each gets its own page; a project can have several sheets. */
+/** Projects — each gets its own page; a project can have several sheets. */
 export const miniProjects = [
   {
     id: "mini-project-1",
-    path: "/mini-project-1",
+    path: "/project-1",
     number: 1,
-    title: "Mini Project 1",
+    title: "Project 1",
     subtitle: "Single-storey house and site plan",
     overview:
       "A single-storey house drawn with its lot: a floor plan placed on a 50 m × 50 m site with a backyard, pool and parking, a side elevation of the same building, and wall and roof construction details.",
@@ -60,7 +60,7 @@ export const miniProjects = [
       {
         id: "mp1-01",
         sheet: "MP1-01",
-        label: "Mini Project 1",
+        label: "Project 1",
         title: "Floor Plan and Site Layout",
         caption:
           "Floor plan with a master bedroom, second bedroom, kitchen, dining and living room and bathroom, set on a 50 m × 50 m lot with a backyard, pool and two-car parking. It demonstrates room layout with furniture and fixture blocks, door swings, and chained dimensions in millimetres along both sides.",
@@ -70,7 +70,7 @@ export const miniProjects = [
       {
         id: "mp1-02",
         sheet: "MP1-02",
-        label: "Mini Project 1",
+        label: "Project 1",
         title: "Side Elevation",
         caption:
           "Side elevation of the house, 23 100 mm long, with a 48° gable roof, a 12° porch roof, the chimney and a foundation on a 3° sloping grade. It demonstrates elevation drafting with linear and angular dimensions, siding and stone patterns, and window placement.",
@@ -80,7 +80,7 @@ export const miniProjects = [
       {
         id: "mp1-03",
         sheet: "MP1-03",
-        label: "Mini Project 1",
+        label: "Project 1",
         title: "Wall and Roof Construction Details",
         caption:
           "Section details of an insulated exterior wall at the floor slab and at the roof eave, including the gutter and downspout. It demonstrates material hatching for insulation, framing and concrete, and dimensioning the thickness of each layer.",
@@ -91,9 +91,9 @@ export const miniProjects = [
   },
   {
     id: "mini-project-2",
-    path: "/mini-project-2",
+    path: "/project-2",
     number: 2,
-    title: "Mini Project 2",
+    title: "Project 2",
     subtitle: "Two-storey house: plans, elevations and section",
     overview:
       "A two-storey detached house with an attached garage, drawn as ground and second floor plans, side and front elevations, and a building section along cutting plane A-A'.",
@@ -101,7 +101,7 @@ export const miniProjects = [
       {
         id: "mp2-01",
         sheet: "MP2-01",
-        label: "Mini Project 2",
+        label: "Project 2",
         title: "Ground and Second Floor Plans",
         caption:
           "The ground floor has the garage, kitchen, great room, powder room and foyer; the second floor has the primary bedroom with ensuite and walk-in closet, laundry, bathroom and two bedrooms. It demonstrates aligned floor plans with overall and chained dimensions, the A-A' cutting plane, hatched wet areas and furniture layout.",
@@ -111,7 +111,7 @@ export const miniProjects = [
       {
         id: "mp2-02",
         sheet: "MP2-02",
-        label: "Mini Project 2",
+        label: "Project 2",
         title: "Elevations and Section A-A'",
         caption:
           "Side and front elevations and building section A-A' of the same house. It demonstrates carrying plan dimensions into elevation, roof hatching, window and door placement, and showing the floor levels inside the building in section.",

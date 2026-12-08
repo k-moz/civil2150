@@ -52,7 +52,7 @@ export default function Home() {
                 to={miniProjects[0].path}
                 className="inline-flex min-h-11 items-center gap-2 border border-navy px-5 text-sm font-semibold text-navy transition-colors hover:bg-mist"
               >
-                Mini projects
+                Projects
               </Link>
             </div>
           </div>

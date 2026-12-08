@@ -8,8 +8,8 @@ Suggested file names (they match the placeholder labels on the site):
 | File name                     | Page             |
 |-------------------------------|------------------|
 | lab-01.png … lab-06.png       | Lab Assignments  |
-| mp1-01.png (mp1-02.png, …)    | Mini Project 1   |
-| mp2-01.png (mp2-02.png, …)    | Mini Project 2   |
+| mp1-01.png (mp1-02.png, …)    | Project 1   |
+| mp2-01.png (mp2-02.png, …)    | Project 2   |
 
 Tips for legible drawings (the rubric wants linework and dimensions readable without zooming):
 - Export as PNG, landscape, at least 2400 px wide, on a white background.

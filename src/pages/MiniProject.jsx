@@ -37,7 +37,7 @@ export default function MiniProject({ project }) {
           <DrawingGallery drawings={project.drawings} headingLevel={3} />
         </section>
 
-        <nav aria-label="Mini projects" className="mt-16 grid gap-px border border-line bg-line sm:grid-cols-2">
+        <nav aria-label="Projects" className="mt-16 grid gap-px border border-line bg-line sm:grid-cols-2">
           {prev ? (
             <PagerLink to={prev.path} label="Previous" title={prev.title} dir="prev" />
           ) : (
