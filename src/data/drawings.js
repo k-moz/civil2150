@@ -44,16 +44,6 @@ export const labDrawings = [
     image: "drawings/lab-03.png",
     alt: "Long elevation of a reinforced concrete beam with evenly spaced stirrups, and a small cross-section showing top and bottom bars, dimensioned",
   },
-  {
-    id: "lab-04",
-    sheet: "L-04",
-    label: "Lab Assignment",
-    title: "Wall and Roof Construction Details",
-    caption:
-      "Section details of an insulated exterior wall at the floor slab and at the roof eave, including the gutter and downspout. It demonstrates material hatching for insulation, framing and concrete, and dimensioning the thickness of each layer.",
-    image: "drawings/lab-04.png",
-    alt: "Two construction section details: an insulated wall meeting a floor slab on grade, and a sloped insulated roof at the eave with a gutter and downspout",
-  },
 ];
 
 /** Mini projects — each gets its own page; a project can have several sheets. */
@@ -65,7 +55,7 @@ export const miniProjects = [
     title: "Mini Project 1",
     subtitle: "Single-storey house and site plan",
     overview:
-      "A single-storey house drawn with its lot: a floor plan placed on a 50 m × 50 m site with a backyard, pool and parking, and a side elevation of the same building.",
+      "A single-storey house drawn with its lot: a floor plan placed on a 50 m × 50 m site with a backyard, pool and parking, a side elevation of the same building, and wall and roof construction details.",
     drawings: [
       {
         id: "mp1-01",
@@ -86,6 +76,16 @@ export const miniProjects = [
           "Side elevation of the house, 23 100 mm long, with a 48° gable roof, a 12° porch roof, the chimney and a foundation on a 3° sloping grade. It demonstrates elevation drafting with linear and angular dimensions, siding and stone patterns, and window placement.",
         image: "drawings/mp1-02.png",
         alt: "Side elevation of a house with a steep gable, chimney, covered porch, siding and stone foundation, with dimensions and roof angles",
+      },
+      {
+        id: "mp1-03",
+        sheet: "MP1-03",
+        label: "Mini Project 1",
+        title: "Wall and Roof Construction Details",
+        caption:
+          "Section details of an insulated exterior wall at the floor slab and at the roof eave, including the gutter and downspout. It demonstrates material hatching for insulation, framing and concrete, and dimensioning the thickness of each layer.",
+        image: "drawings/mp1-03.png",
+        alt: "Two construction section details: an insulated wall meeting a floor slab on grade, and a sloped insulated roof at the eave with a gutter and downspout",
       },
     ],
   },
