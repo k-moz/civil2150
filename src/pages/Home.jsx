@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, FileImage, Layers } from "lucide-react";
+import { ArrowRight, Layers } from "lucide-react";
 import Container from "../components/Container.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import TitleBlock from "../components/TitleBlock.jsx";
@@ -107,19 +107,14 @@ export default function Home() {
       {/* ---------- Drawing register ---------- */}
       <section aria-labelledby="register-title">
         <Container className="pt-16 sm:pt-20">
-          <SectionHeading index="§" title="Drawing register" id="register-title">
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate-600">
-              {drawingRegister.filter((d) => d.image).length} / {drawingRegister.length} added
-            </p>
-          </SectionHeading>
+          <SectionHeading index="§" title="Drawing register" id="register-title" />
           <div className="overflow-x-auto border border-line">
-            <table className="w-full min-w-[560px] border-collapse text-left text-[15px]">
+            <table className="w-full min-w-[480px] border-collapse text-left text-[15px]">
               <thead className="bg-mist font-mono text-[11px] uppercase tracking-[0.14em] text-slate-600">
                 <tr>
                   <th scope="col" className="px-4 py-3 font-medium">Sheet</th>
                   <th scope="col" className="px-4 py-3 font-medium">Title</th>
                   <th scope="col" className="px-4 py-3 font-medium">Section</th>
-                  <th scope="col" className="px-4 py-3 font-medium">Status</th>
                 </tr>
               </thead>
               <tbody>
@@ -132,17 +127,6 @@ export default function Home() {
                       </Link>
                     </td>
                     <td className="whitespace-nowrap px-4 py-3 text-slate-600">{d.section}</td>
-                    <td className="whitespace-nowrap px-4 py-3">
-                      {d.image ? (
-                        <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-steel">
-                          <FileImage size={14} aria-hidden="true" /> Added
-                        </span>
-                      ) : (
-                        <span className="border border-dashed border-line-strong px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.12em] text-slate-600">
-                          Placeholder
-                        </span>
-                      )}
-                    </td>
                   </tr>
                 ))}
               </tbody>
