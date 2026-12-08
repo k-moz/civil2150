@@ -54,6 +54,8 @@ export const miniProjects = [
     number: 1,
     title: "Project 1",
     subtitle: "Residential Cottage Design & Architectural Drafting",
+    projectType: "Final Course Project",
+    software: "AutoCAD",
     overview:
       "A two-phase architectural design and technical drafting project for a proposed cottage in Georgian Bay, Muskoka, Ontario. The project encompasses a detailed side elevation, wall cross-section, and a ground floor plan within a 50 m × 50 m permissible building zone. Developed using AutoCAD, the project demonstrates architectural drafting, construction detailing, functional space planning, site integration, and professional engineering documentation, balancing technical accuracy with aesthetic and client requirements.",
     drawings: [
@@ -95,6 +97,8 @@ export const miniProjects = [
     number: 2,
     title: "Project 2",
     subtitle: "Two-storey house: plans, elevations and section",
+    projectType: "Final Course Project", // TODO: confirm — copied from Project 1
+    software: "AutoCAD",
     overview:
       "A two-storey detached house with an attached garage, drawn as ground and second floor plans, side and front elevations, and a building section along cutting plane A-A'.",
     drawings: [

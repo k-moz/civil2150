@@ -18,9 +18,14 @@ export default function MiniProject({ project }) {
         eyebrow={`Section ${String(i + 2).padStart(2, "0")} · ${site.course.code}`}
         title={project.title}
         description={project.subtitle}
+        metaLayout="grid"
         meta={[
-          { label: "Sheets", value: project.drawings.length },
+          { label: "Institution", value: site.university },
+          { label: "Course", value: `${site.course.code} – ${site.course.title}` },
+          { label: "Project type", value: project.projectType },
           { label: "Term", value: site.term },
+          { label: "Software", value: project.software },
+          { label: "Sheets", value: project.drawings.length },
         ]}
       />
 
