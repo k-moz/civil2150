@@ -1,11 +1,42 @@
-# CAD Drawing Portfolio — CIVL 2150
+# Kasra Moazen — CIVL 2150 e-Portfolio
 
-A small static website (HTML + CSS + a little JavaScript) showcasing CAD drawings from
-CIVL 2150 Civil Engineering Graphics, Fall 2026.
+CAD drawing portfolio for CIVL 2150 Civil Engineering Graphics (York University, Fall 2026).
+Built with React, Vite, Tailwind CSS and Lucide icons; deployed to GitHub Pages.
 
-- `index.html` — page content: headings and captions for each drawing
-- `styles.css` — layout and colours (edit the tokens at the top to change the look)
-- `script.js` — loads drawings from `images/` and shows placeholders for missing ones; click a drawing to enlarge it
-- `images/` — put exported drawings here (see `images/README.md` for file names)
+## Editing content
 
-To preview locally, open `index.html` in a browser.
+Everything you'll normally change is in `src/data/`:
+
+- `site.js` — name, program, course, intro text
+- `drawings.js` — every drawing: sheet number, title, caption, image path
+- `navigation.js` — header/footer links
+
+To add a drawing, put the PNG in `public/drawings/` and set `image: "drawings/<file>.png"`
+on its entry in `drawings.js` (see `public/drawings/README.md`).
+
+## Commands
+
+```bash
+npm install      # once
+npm run dev      # local dev server with hot reload
+npm run build    # production build into dist/
+npm run preview  # serve the production build locally
+```
+
+## Structure
+
+```
+src/
+  components/   Layout, Header, Footer, PageHeader, SectionHeading, TitleBlock,
+                DrawingGallery, DrawingSheet, DrawingPlaceholder, Lightbox
+  pages/        Home, Labs, MiniProject, NotFound
+  data/         site.js, drawings.js, navigation.js
+  lib/          assetUrl.js
+public/drawings/  exported drawing images
+```
+
+## Deployment
+
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it
+to GitHub Pages. Routing uses hash URLs (`/#/labs`) so every page works on Pages without
+server configuration.
