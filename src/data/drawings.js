@@ -2,53 +2,90 @@
 // All portfolio content lives here. Edit this file to update the site.
 //
 // To add a drawing:
-//   1. Export it as PNG (landscape, ≥ 2400 px wide, white background).
-//   2. Save it in public/drawings/, e.g. public/drawings/lab-01.png
-//   3. Set  image: "drawings/lab-01.png"  on the matching entry below,
-//      and replace the placeholder title and caption with your own words.
+//   1. Export it as PNG (landscape, ≥ 2400 px wide for best legibility).
+//   2. Save it in public/drawings/, e.g. public/drawings/lab-05.png
+//   3. Add an entry below with  image: "drawings/lab-05.png"  and your own title and caption.
 //
 // Entries with  image: null  show a clearly labelled placeholder.
 // ------------------------------------------------------------------
 
-const PLACEHOLDER_CAPTION =
-  "Placeholder caption. Describe what this drawing is and what it demonstrates, then add a sentence on a choice you made or a difficulty you solved.";
-
 /** @typedef {{ id: string, sheet: string, label: string, title: string, caption: string, image: string | null, alt: string }} Drawing */
 
-/** Lab assignments — add or remove entries to match your actual labs. */
+/** Lab assignments. */
 /** @type {Drawing[]} */
-export const labDrawings = [1, 2, 3, 4, 5, 6].map((n) => {
-  const num = String(n).padStart(2, "0");
-  return {
-    id: `lab-${num}`,
-    sheet: `L-${num}`,
-    label: `Lab ${n}`,
-    title: `Lab ${n} — drawing title to be added`,
-    caption: PLACEHOLDER_CAPTION,
-    image: null, // e.g. "drawings/lab-01.png"
-    alt: `Lab ${n} CAD drawing`,
-  };
-});
+export const labDrawings = [
+  {
+    id: "lab-01",
+    sheet: "L-01",
+    label: "Lab Assignment",
+    title: "Section B-B and Side View",
+    caption:
+      "A rectangular block with three drilled holes, drawn as a full section B-B and a side view. It shows section hatching, centre lines through each hole, hidden lines for the bores in the side view, and every hole located by dimensions from the edges of the block.",
+    image: "drawings/lab-01.png",
+    alt: "Section B-B of a 30 by 40 block with three holes, and a side view showing the bores as hidden lines, fully dimensioned",
+  },
+  {
+    id: "lab-02",
+    sheet: "L-02",
+    label: "Lab Assignment",
+    title: "3D Solid Model of a Building Shell",
+    caption:
+      "A 3D solid model of an L-shaped single-storey building shell with interior partitions and door and window openings through the walls. It demonstrates turning a 2D wall layout into a 3D model and presenting it in an isometric view.",
+    image: "drawings/lab-02.png",
+    alt: "Isometric view of a grey 3D solid model of L-shaped walls with interior partitions and rectangular door and window openings",
+  },
+  {
+    id: "lab-03",
+    sheet: "L-03",
+    label: "Lab Assignment",
+    title: "Reinforced Concrete Beam Detail",
+    caption:
+      "Elevation and cross-section of a 6750 mm reinforced concrete beam, 325 × 615 mm, with 3-20M bottom bars, 3-10M top bars and 10M stirrups at 350 mm spacing. It demonstrates reinforcement detailing with leader callouts, concrete hatching and cover dimensions.",
+    image: "drawings/lab-03.png",
+    alt: "Long elevation of a reinforced concrete beam with evenly spaced stirrups, and a small cross-section showing top and bottom bars, dimensioned",
+  },
+  {
+    id: "lab-04",
+    sheet: "L-04",
+    label: "Lab Assignment",
+    title: "Wall and Roof Construction Details",
+    caption:
+      "Section details of an insulated exterior wall at the floor slab and at the roof eave, including the gutter and downspout. It demonstrates material hatching for insulation, framing and concrete, and dimensioning the thickness of each layer.",
+    image: "drawings/lab-04.png",
+    alt: "Two construction section details: an insulated wall meeting a floor slab on grade, and a sloped insulated roof at the eave with a gutter and downspout",
+  },
+];
 
-/** Mini projects — each gets its own page. Add more sheets to `drawings` if a project has several. */
+/** Mini projects — each gets its own page; a project can have several sheets. */
 export const miniProjects = [
   {
     id: "mini-project-1",
     path: "/mini-project-1",
     number: 1,
     title: "Mini Project 1",
-    subtitle: "Project title to be added",
+    subtitle: "Single-storey house and site plan",
     overview:
-      "Placeholder overview. Summarise the brief for this project, what you had to produce, and the main drafting techniques it brought together.",
+      "A single-storey house drawn with its lot: a floor plan placed on a 50 m × 50 m site with a backyard, pool and parking, and a side elevation of the same building.",
     drawings: [
       {
         id: "mp1-01",
         sheet: "MP1-01",
         label: "Mini Project 1",
-        title: "Mini Project 1 — sheet title to be added",
-        caption: PLACEHOLDER_CAPTION,
-        image: null, // e.g. "drawings/mini-project-1.png"
-        alt: "Mini Project 1 CAD drawing",
+        title: "Floor Plan and Site Layout",
+        caption:
+          "Floor plan with a master bedroom, second bedroom, kitchen, dining and living room and bathroom, set on a 50 m × 50 m lot with a backyard, pool and two-car parking. It demonstrates room layout with furniture and fixture blocks, door swings, and chained dimensions in millimetres along both sides.",
+        image: "drawings/mp1-01.png",
+        alt: "Floor plan of a single-storey house on a square lot with a backyard, a pool and two parked cars, dimensioned in red along the edges",
+      },
+      {
+        id: "mp1-02",
+        sheet: "MP1-02",
+        label: "Mini Project 1",
+        title: "Side Elevation",
+        caption:
+          "Side elevation of the house, 23 100 mm long, with a 48° gable roof, a 12° porch roof, the chimney and a foundation on a 3° sloping grade. It demonstrates elevation drafting with linear and angular dimensions, siding and stone patterns, and window placement.",
+        image: "drawings/mp1-02.png",
+        alt: "Side elevation of a house with a steep gable, chimney, covered porch, siding and stone foundation, with dimensions and roof angles",
       },
     ],
   },
@@ -57,18 +94,29 @@ export const miniProjects = [
     path: "/mini-project-2",
     number: 2,
     title: "Mini Project 2",
-    subtitle: "Project title to be added",
+    subtitle: "Two-storey house: plans, elevations and section",
     overview:
-      "Placeholder overview. Summarise the brief for this project, what you had to produce, and the main drafting techniques it brought together.",
+      "A two-storey detached house with an attached garage, drawn as ground and second floor plans, side and front elevations, and a building section along cutting plane A-A'.",
     drawings: [
       {
         id: "mp2-01",
         sheet: "MP2-01",
         label: "Mini Project 2",
-        title: "Mini Project 2 — sheet title to be added",
-        caption: PLACEHOLDER_CAPTION,
-        image: null, // e.g. "drawings/mini-project-2.png"
-        alt: "Mini Project 2 CAD drawing",
+        title: "Ground and Second Floor Plans",
+        caption:
+          "The ground floor has the garage, kitchen, great room, powder room and foyer; the second floor has the primary bedroom with ensuite and walk-in closet, laundry, bathroom and two bedrooms. It demonstrates aligned floor plans with overall and chained dimensions, the A-A' cutting plane, hatched wet areas and furniture layout.",
+        image: "drawings/mp2-01.png",
+        alt: "Ground floor and second floor plans of a two-storey house side by side, with labelled rooms, furniture, stairs and dimensions",
+      },
+      {
+        id: "mp2-02",
+        sheet: "MP2-02",
+        label: "Mini Project 2",
+        title: "Elevations and Section A-A'",
+        caption:
+          "Side and front elevations and building section A-A' of the same house. It demonstrates carrying plan dimensions into elevation, roof hatching, window and door placement, and showing the floor levels inside the building in section.",
+        image: "drawings/mp2-02.png",
+        alt: "Side view, front view and sectional view A-A' of a two-storey house with hatched hip roof, windows, garage doors and dimensions",
       },
     ],
   },

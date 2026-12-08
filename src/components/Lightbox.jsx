@@ -85,7 +85,7 @@ export default function Lightbox({ items, index, onClose, onNavigate }) {
             <img
               src={assetUrl(drawing.image)}
               alt={drawing.alt}
-              className={actualSize ? "max-w-none bg-white" : "max-h-full max-w-full bg-white object-contain"}
+              className={actualSize ? "max-w-none" : "max-h-full max-w-full object-contain"}
             />
           ) : (
             <div className="w-full max-w-[min(100%,calc((100dvh-160px)*1.414))]">

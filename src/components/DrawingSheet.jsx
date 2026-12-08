@@ -32,7 +32,7 @@ export default function DrawingSheet({ drawing, onOpen, headingLevel = 2 }) {
         </button>
       </div>
 
-      <div onClick={onOpen} className="cursor-zoom-in bg-white">
+      <div onClick={onOpen} className={`cursor-zoom-in ${drawing.image ? "bg-[#212830]" : "bg-white"}`}>
         {drawing.image ? (
           <img
             src={assetUrl(drawing.image)}
